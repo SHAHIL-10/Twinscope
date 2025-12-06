@@ -1,0 +1,4 @@
+opencv-python
+scikit-image
+python-docx
+PyPDF2
